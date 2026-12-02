@@ -1,0 +1,42 @@
+/* Demo: ponsel menempel di kiri, daftar fitur di kanan. Fitur yang sedang di tengah layar mengganti isi ponsel. */
+.demo { padding-top: 120px !important; padding-bottom: 60px !important; }
+.demo-grid { display: grid; grid-template-columns: minmax(320px, 420px) 1fr; gap: clamp(32px, 6vw, 88px); margin-top: 64px; align-items: start; }
+
+.phone-col { position: sticky; top: calc(var(--nav-h) + 20px); display: grid; justify-items: center; gap: 14px; }
+.phone-float { will-change: transform; }
+.phone-col .phone { width: min(340px, calc((100svh - var(--nav-h) - 90px) * .468)); }
+.phone-hint { margin: 0; color: var(--tx-3); font-size: 12.5px; }
+
+.features { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.feat { min-height: 62vh; display: flex; align-items: center; }
+.feat:first-child { min-height: 44vh; align-items: flex-start; padding-top: 6vh; }
+.feat:last-child { min-height: 56vh; }
+.feat button { display: flex; align-items: flex-start; gap: 18px; width: 100%; text-align: left; padding: 22px; border-radius: 22px;
+  background: transparent; border: 1px solid transparent; cursor: pointer; opacity: .5;
+  transition: opacity .4s var(--ease), background-color .4s, border-color .4s, transform .4s var(--ease); }
+.feat button:hover { opacity: .8; }
+.feat.on button { opacity: 1; background: #fff; border-color: var(--line); transform: translateX(6px); box-shadow: 0 20px 40px -26px rgba(165, 46, 54, .45); }
+.f-ic { flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+  background: rgba(255, 128, 106, .2); color: var(--c-wine); transition: background-color .4s, color .4s; }
+.feat.on .f-ic { background: var(--c-light); color: var(--tx); }
+.f-tx { display: flex; flex-direction: column; gap: 6px; }
+.f-tx b { font-size: clamp(19px, 2vw, 24px); font-weight: 800; letter-spacing: -.015em; line-height: 1.25; color: var(--tx); }
+.f-tx > span { color: var(--tx-2); font-size: 15.5px; line-height: 1.6; }
+
+/* tablet & HP: ponsel di atas, fitur jadi kartu yang bisa diketuk */
+@media (max-width: 960px) {
+  .demo { padding-top: 96px !important; }
+  .demo-grid { grid-template-columns: 1fr; gap: 28px; margin-top: 40px; }
+  .phone-col { position: relative; top: 0; }
+  .phone-col .phone { width: clamp(272px, 78vw, 340px); }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .feat, .feat:first-child, .feat:last-child { min-height: 0; padding: 0; align-items: stretch; }
+  .feat button { opacity: 1; padding: 18px; background: var(--surface); border-color: var(--line); height: 100%; }
+  .feat.on button { transform: none; border-color: var(--c-light); background: #fff; box-shadow: 0 0 0 3px rgba(255, 128, 106, .22); }
+  .f-tx > span { font-size: 14.5px; }
+}
+@media (max-width: 600px) {
+  .features { grid-template-columns: 1fr; }
+  .feat button { gap: 14px; padding: 16px; }
+  .f-ic { width: 42px; height: 42px; border-radius: 12px; }
+}

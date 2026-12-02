@@ -1,0 +1,91 @@
+/* Halaman pendukung (verifikasi, reset password, pembaruan, syarat): satu kartu di tengah dengan tema yang sama seperti beranda. */
+body.sub { min-height: 100svh; display: flex; flex-direction: column; align-items: center;
+  padding: calc(18px + env(safe-area-inset-top)) 18px calc(28px + env(safe-area-inset-bottom)); }
+
+/* bilah merek kecil di atas, kembali ke beranda */
+.topbar { width: 100%; max-width: 560px; display: flex; align-items: center; justify-content: space-between; margin-bottom: clamp(20px, 6vh, 56px); }
+.topbar .brand { gap: 10px; }
+.topbar .home { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px;
+  background: rgba(255, 255, 255, .6); border: 1px solid var(--line); color: var(--tx-2); font-size: 13.5px; font-weight: 700; text-decoration: none; }
+.topbar .home:hover { background: #fff; color: var(--tx); }
+
+.sheet { width: 100%; max-width: 440px; margin: auto 0; padding: 30px 26px 26px; border-radius: 28px; text-align: center;
+  background: rgba(255, 255, 255, .78); border: 1px solid var(--line); box-shadow: 0 40px 80px -48px rgba(165, 46, 54, .55);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); animation: rise .7s var(--ease) both; }
+.sheet.wide { max-width: 520px; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+
+.mark { position: relative; width: 92px; margin: 0 auto; }
+.mark img { width: 92px; height: 92px; border-radius: 24px; box-shadow: 0 18px 36px -16px rgba(53, 16, 22, .55), 0 0 0 1px rgba(53, 16, 22, .08); }
+.badge { position: absolute; right: -10px; bottom: -10px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--ok); color: #fff; border: 4px solid #fff; animation: pop .5s .25s var(--ease) both; }
+.badge.up { background: var(--c-light); color: var(--tx); }
+body.err .badge { background: var(--c-coral); }
+@keyframes pop { from { transform: scale(0); } }
+
+.pill-tag { display: inline-block; margin-top: 22px; padding: 5px 12px; border-radius: 999px; background: rgba(255, 128, 106, .2);
+  color: var(--c-wine); font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+.sheet h1 { margin: 22px 0 8px; font-size: clamp(23px, 5vw, 28px); line-height: 1.15; }
+.pill-tag + h1 { margin-top: 12px; }
+.sheet .msg { margin: 0; color: var(--tx-2); font-size: 15px; line-height: 1.6; }
+.sheet .meta { margin: 10px 0 0; color: var(--tx-3); font-size: 13px; min-height: 20px; }
+.sheet .btn { width: 100%; margin-top: 24px; }
+.sheet .btn + .btn { margin-top: 10px; }
+.sheet .link { display: inline-block; margin-top: 14px; padding: 8px; color: var(--tx-2); font-size: 14px; font-weight: 700; text-decoration: none; }
+.sheet .link:hover { color: var(--c-coral); }
+.hint { margin-top: 16px; padding: 12px 14px; border-radius: 14px; background: rgba(255, 229, 222, .7); border: 1px solid var(--line);
+  color: var(--tx-2); font-size: 13.5px; line-height: 1.55; text-align: left; }
+.hint a { color: var(--c-wine); font-weight: 800; }
+
+/* formulir password */
+.form { display: flex; flex-direction: column; gap: 14px; margin-top: 24px; text-align: left; }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; font-weight: 700; color: var(--tx-2); }
+.field input { min-height: 52px; padding: 0 16px; border-radius: 16px; border: 1.5px solid var(--line-2); background: #fff; color: var(--tx);
+  font: inherit; font-size: 16px; font-weight: 500; transition: border-color .2s, box-shadow .2s; }
+.field input::placeholder { color: rgba(122, 58, 64, .55); }
+.field input:focus { outline: none; border-color: var(--c-coral); box-shadow: 0 0 0 4px rgba(255, 128, 106, .25); }
+.check { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: var(--tx-2); cursor: pointer; }
+.check input { width: 20px; height: 20px; margin: 0; accent-color: var(--c-coral); }
+.err-t { min-height: 20px; color: #B3261E; font-size: 13.5px; font-weight: 700; }
+.form .btn { margin-top: 2px; }
+.btn:disabled { opacity: .6; cursor: default; }
+
+/* kotak isi (catatan rilis, langkah) di halaman pembaruan */
+.box { margin-top: 18px; padding: 18px; border-radius: 20px; background: rgba(255, 246, 242, .9); border: 1px solid var(--line); text-align: left; }
+.box h2 { font-size: 16px; margin-bottom: 10px; }
+.notes { margin: 0; padding-left: 20px; color: var(--tx-2); font-size: 14.5px; line-height: 1.6; }
+.notes li { margin: 4px 0; }
+.notes li::marker { color: var(--c-coral); }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; display: flex; flex-direction: column; gap: 12px; }
+.steps li { counter-increment: s; position: relative; padding-left: 38px; color: var(--tx-2); font-size: 14.5px; line-height: 1.55; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: -1px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255, 128, 106, .22); color: var(--c-wine); font-size: 12.5px; font-weight: 800; }
+.steps b { color: var(--tx); }
+.safe { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0 0; padding: 12px 14px; border-radius: 14px; background: rgba(61, 190, 132, .12);
+  color: #1F6B47; font-size: 13.5px; line-height: 1.5; }
+.safe svg { flex: none; margin-top: 1px; }
+
+.sub-foot { margin-top: 28px; color: var(--tx-3); font-size: 13px; text-align: center; }
+.sub-foot a { color: var(--c-wine); font-weight: 700; text-decoration: none; }
+.sub-foot a:hover { color: var(--c-coral); }
+
+/* halaman dokumen (syarat & ketentuan) */
+.doc { width: 100%; max-width: 720px; animation: rise .7s var(--ease) both; }
+.doc h1 { font-size: clamp(30px, 6vw, 44px); }
+.doc .upd { margin-top: 8px; color: var(--tx-3); font-size: 13.5px; }
+.doc .intro { margin: 18px 0 6px; color: var(--tx-2); font-size: 16px; line-height: 1.7; }
+.term { margin-top: 14px; padding: 20px 22px; border-radius: 22px; background: rgba(255, 255, 255, .78); border: 1px solid var(--line); }
+.term.key { background: linear-gradient(160deg, #fff 30%, #FFE5DE); border-color: rgba(226, 84, 84, .4); }
+.term h2 { font-size: 17px; margin-bottom: 8px; }
+.term h2 span { color: var(--c-coral); margin-right: 6px; }
+.term p, .term li { color: var(--tx-2); font-size: 15px; line-height: 1.7; }
+.term p { margin: 0; }
+.term ul { margin: 6px 0 0; padding-left: 20px; }
+.term li { margin: 2px 0; }
+.term li::marker { color: var(--c-coral); }
+.term b { color: var(--tx); }
+.doc .btn { margin-top: 26px; }
+
+[hidden] { display: none !important; }
+.topbar .brand span { display: inline; }
+.topbar.wide { max-width: 720px; }

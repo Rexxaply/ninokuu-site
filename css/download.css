@@ -1,0 +1,44 @@
+/* Download: dua kartu aplikasi + panduan pasang */
+.dl { padding-top: 120px !important; padding-bottom: 40px !important; }
+.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 860px; margin: 56px auto 0; }
+.app { position: relative; display: flex; flex-direction: column; gap: 20px; padding: 26px; border-radius: 26px; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--line); transition: transform .4s var(--ease), border-color .3s, box-shadow .4s;
+  box-shadow: 0 24px 50px -36px rgba(165, 46, 54, .4); }
+.app.live { background: linear-gradient(160deg, #FFFFFF 30%, #FFE5DE); border-color: var(--line-2); }
+.app.live::before { content: ""; position: absolute; width: 240px; height: 240px; right: -80px; top: -90px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 128, 106, .4), transparent); pointer-events: none; }
+.app.live:hover { transform: translateY(-4px); box-shadow: 0 34px 60px -30px rgba(165, 46, 54, .5); }
+.app-ic { width: 76px; height: 76px; border-radius: 20px; box-shadow: 0 16px 32px -14px rgba(53, 16, 22, .5), 0 0 0 1px rgba(53, 16, 22, .08); }
+.app-tx h3 { font-size: 26px; }
+.app-tx p { margin: 4px 0 0; color: var(--tx-2); font-size: 15px; }
+.app-tx .app-meta { margin-top: 10px; font-size: 13px; color: var(--tx-3); min-height: 20px; }
+.app.soon { background: rgba(255, 255, 255, .5); }
+.app.soon .app-ic { filter: saturate(.75); }
+.app .btn { margin-top: auto; }
+/* sorotan singkat saat tiba dari tombol "Unduh" */
+.app.flash { animation: flash 1.2s var(--ease); }
+@keyframes flash { 0% { box-shadow: 0 0 0 0 rgba(255, 128, 106, .0); } 30% { box-shadow: 0 0 0 6px rgba(255, 128, 106, .45); } 100% { box-shadow: 0 0 0 0 rgba(255, 128, 106, 0); } }
+
+.guide { max-width: 860px; margin: 18px auto 0; padding: 26px; border-radius: 26px; background: rgba(255, 255, 255, .7); border: 1px solid var(--line); }
+.guide h3 { font-size: 18px; margin-bottom: 16px; }
+.guide ol { list-style: none; margin: 0; padding: 0; counter-reset: s; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+.guide li { counter-increment: s; position: relative; padding-left: 42px; color: var(--tx-2); font-size: 14.5px; line-height: 1.6; }
+.guide li::before { content: counter(s); position: absolute; left: 0; top: -1px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255, 128, 106, .22); color: var(--c-wine); font-size: 13px; font-weight: 800; }
+.guide li b { color: var(--tx); }
+.agree, .sha { margin: 20px 0 0; color: var(--tx-3); font-size: 13px; }
+.sha { margin-top: 6px; font-variant-numeric: tabular-nums; }
+.agree a { color: var(--c-wine); font-weight: 700; text-decoration: none; }
+.agree a:hover { color: var(--c-coral); }
+
+@media (max-width: 760px) {
+  .dl { padding-top: 96px !important; }
+  .apps { grid-template-columns: 1fr; margin-top: 40px; }
+  .app { flex-direction: row; flex-wrap: wrap; align-items: center; padding: 20px; gap: 16px; }
+  .app-ic { width: 64px; height: 64px; border-radius: 17px; }
+  .app-tx { flex: 1; min-width: 0; }
+  .app-tx h3 { font-size: 22px; }
+  .app .btn { flex: 1 1 100%; }
+  .guide { padding: 20px; }
+  .guide ol { grid-template-columns: 1fr; }
+}

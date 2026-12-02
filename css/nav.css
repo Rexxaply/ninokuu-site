@@ -1,0 +1,31 @@
+/* Navigasi tunggal: bilah kaca menempel di atas; tiap tautan menggulung ke bagiannya */
+.nav {
+  position: fixed; z-index: 50; left: 50%; top: calc(12px + env(safe-area-inset-top));
+  transform: translateX(-50%); width: min(calc(100% - 24px), 760px); height: 60px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 8px 0 10px;
+  border-radius: 20px; background: rgba(255, 255, 255, .6); border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%);
+  transition: background-color .3s, box-shadow .3s, border-color .3s;
+}
+.nav.scrolled { background: rgba(255, 252, 250, .95); border-color: var(--line-2); box-shadow: 0 18px 40px -22px rgba(165, 46, 54, .4); }
+
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 17px; letter-spacing: -.01em; flex: none; color: var(--tx); }
+.brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 0 0 1px rgba(53, 16, 22, .08); }
+
+.links { position: relative; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 14px; background: rgba(255, 229, 222, .75); }
+.links a { position: relative; z-index: 1; display: grid; place-items: center; min-height: 40px; padding: 0 16px; border-radius: 11px;
+  font-size: 14.5px; font-weight: 700; text-decoration: none; color: var(--tx-2); transition: color .25s; white-space: nowrap; }
+.links a:hover { color: var(--tx); }
+.links a[aria-current="true"] { color: var(--c-deep); }
+/* penanda aktif yang meluncur di belakang tautan */
+.pill { position: absolute; z-index: 0; top: 4px; left: 0; height: 40px; width: 0; border-radius: 11px; background: var(--c-light);
+  box-shadow: 0 8px 18px -8px rgba(226, 84, 84, .7); transition: transform .45s var(--ease), width .45s var(--ease); }
+
+@media (max-width: 480px) {
+  .nav { padding: 0 6px 0 8px; gap: 6px; }
+  .brand span { display: none; }
+  .links a { padding: 0 13px; font-size: 14px; }
+}
+@media (max-width: 340px) {
+  .links a { padding: 0 9px; font-size: 13px; }
+}
