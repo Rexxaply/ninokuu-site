@@ -71,7 +71,7 @@
       <div class="layer app-tile nn-tile" data-depth="0.40" data-depth-m="0.85" data-tilt="28"><img src="img/ninonime.png" alt=""></div>
       <div class="layer chip c3" data-depth="0.58" data-tilt="40">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg>
-        <span><b>NinoNime</b> · segera hadir</span>
+        <span><b>NinoNime</b> · sudah rilis</span>
       </div>
       <div class="layer chip c1" data-depth="0.62" data-tilt="44">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
@@ -88,11 +88,11 @@
     </a>
   </section>
 
-  <!-- NINONIME (bagian dari Beranda): aplikasi saudara yang segera hadir -->
+  <!-- NINONIME (bagian dari Beranda): aplikasi saudara, sudah rilis -->
   <section class="nn" id="ninonime" aria-labelledby="nn-t">
     <div class="nn-card reveal">
       <div class="nn-copy">
-        <p class="nn-tag"><span class="dot"></span>Segera hadir</p>
+        <p class="nn-tag"><span class="dot"></span>Sudah tersedia</p>
         <h2 id="nn-t">Kenalan dengan <span class="nn-name">Nino<b>Nime</b></span></h2>
         <p class="nn-lead">Saudara baru Ninokuu untuk nonton anime. Satu akun untuk keduanya, jadi kamu tinggal masuk dan lanjut.</p>
         <ul class="nn-list">
@@ -102,7 +102,7 @@
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg>Masuk dengan akun Ninokuu-mu</li>
         </ul>
         <div class="nn-cta">
-          <span class="btn nn-soon" aria-disabled="true">Coming Soon</span>
+          <a class="btn primary" id="dl-nn-top" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Unduh NinoNime</span></a>
           <a class="nn-more" href="#download" data-go="download">Lihat di Download</a>
         </div>
       </div>
@@ -191,14 +191,16 @@
         </a>
       </article>
 
-      <article class="app soon reveal">
+      <article class="app live reveal">
         <img class="app-ic" src="img/ninonime.png" alt="Ikon aplikasi NinoNime" width="88" height="88">
         <div class="app-tx">
           <h3>NinoNime</h3>
           <p>Aplikasi nonton anime</p>
-          <p class="app-meta">Sedang dikembangkan</p>
+          <p class="app-meta" data-meta-nn>Rilis terbaru dari GitHub</p>
         </div>
-        <span class="btn wide disabled" aria-disabled="true">Coming Soon</span>
+        <a class="btn primary wide" id="dl-btn-nn" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          <span id="dl-txt-nn">Unduh APK</span>
+        </a>
       </article>
     </div>
 
@@ -206,8 +208,8 @@
       <h3>Cara memasang</h3>
       <ol>
         <li><b>Ketuk "Unduh APK"</b> dan tunggu sampai unduhan selesai. Cukup sekali ketuk.</li>
-        <li><b>Buka file ninokuu.apk</b> dari notifikasi unduhan atau folder <i>Download</i>.</li>
-        <li>Bila muncul peringatan, <b>izinkan "Instal aplikasi tidak dikenal"</b> untuk browser yang kamu pakai. Ninokuu belum ada di Play Store.</li>
+        <li><b>Buka file APK-nya</b> (ninokuu.apk atau ninonime.apk) dari notifikasi unduhan atau folder <i>Download</i>.</li>
+        <li>Bila muncul peringatan, <b>izinkan "Instal aplikasi tidak dikenal"</b> untuk browser yang kamu pakai. Ninokuu dan NinoNime belum ada di Play Store.</li>
         <li>Bila Play Protect bertanya, pilih <b>"Detail lainnya" → "Tetap instal"</b>.</li>
         <li><b>Ketuk Instal</b>, lalu buka Ninokuu. Koleksi, riwayat, dan akunmu tetap aman saat memperbarui.</li>
       </ol>
