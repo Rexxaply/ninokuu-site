@@ -1,0 +1,20 @@
+// Tautan bagikan profil NinoNime: https://ninokuu.site/ninonime/u/<uid>. Dilayani lewat 404.html (GitHub Pages tanpa rewrite).
+// Android: buka aplikasi di profil itu; bila belum terpasang, Chrome membawa pengguna ke halaman unduh.
+const m = location.pathname.match(/\/ninonime\/u\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\/?$/i);
+const FALLBACK = "https://ninokuu.site/ninonime/download";
+const $ = (id) => document.getElementById(id);
+if (!m) {
+  $("tag").textContent = "404";
+  $("h").textContent = "Halaman tidak ditemukan";
+  $("msg").textContent = "Alamat ini tidak ada di ninokuu.site.";
+  $("open").href = "/";
+  $("openT").textContent = "Ke beranda";
+  $("dl").hidden = true;
+} else {
+  const uid = m[1].toLowerCase();
+  const android = /android/i.test(navigator.userAgent);
+  const intent = `intent://u/${uid}#Intent;scheme=ninonime;package=com.ninonime.app;S.browser_fallback_url=${encodeURIComponent(FALLBACK)};end`;
+  $("open").href = android ? intent : `ninonime://u/${uid}`;
+  if (android) location.href = intent;
+  else $("msg").textContent = "Buka tautan ini dari HP Android yang punya aplikasi NinoNime.";
+}

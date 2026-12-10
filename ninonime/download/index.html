@@ -1,75 +1,53 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Unduh NinoNime</title>
 <meta name="description" content="NinoNime: aplikasi nonton anime, donghua, drama, dan film untuk Android.">
-<meta name="theme-color" content="#0B1018">
-<link rel="icon" href="/favicon.png">
-<style>
-  :root{--bg:#0B1018;--s1:#141B27;--s2:#1C2533;--gold:#F2B33D;--red:#E0242B;--tx:#F2F4F8;--mu:#A3ACBD}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
-  .w{max-width:520px;margin:0 auto;padding:40px 20px 56px}
-  .hero{text-align:center}
-  .hero img{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 40px rgba(242,179,61,.18)}
-  h1{font-size:28px;margin:18px 0 6px;letter-spacing:-.3px}
-  .sub{color:var(--mu);margin:0 0 24px;font-size:15px}
-  .btn{display:block;background:var(--gold);color:#0B1018;font-weight:800;text-align:center;text-decoration:none;padding:15px 18px;border-radius:16px;font-size:16px}
-  .btn small{display:block;font-weight:600;opacity:.75;font-size:12px;margin-top:2px}
-  .card{background:var(--s1);border-radius:20px;padding:18px 18px;margin-top:18px}
-  .card h2{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mu);margin:0 0 10px}
-  ul,ol{margin:0;padding-left:20px;color:var(--tx);font-size:14.5px}
-  li{margin:5px 0}
-  .note{color:var(--mu);font-size:12.5px;margin-top:10px}
-  .dev{display:block;text-align:center;color:var(--mu);font-size:13px;margin-top:16px}
-  #notes li{color:var(--mu)}
-  footer{text-align:center;color:var(--mu);font-size:12px;margin-top:28px}
-</style>
+<meta name="theme-color" content="#FFE5DE">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; object-src 'none'; form-action 'none'">
+<link rel="icon" href="../../img/ninonime.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="../../css/base.css">
+<link rel="stylesheet" href="../../css/nav.css">
+<link rel="stylesheet" href="../../css/page.css">
 </head>
-<body>
-<div class="w" id="download">
-  <div class="hero">
-    <img src="/img/ninonime.png" alt="NinoNime">
-    <h1>NinoNime</h1>
-    <p class="sub">Anime, donghua, drama, dan film dalam satu aplikasi Android.</p>
-    <a class="btn" id="dl" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk">
-      Unduh APK<small id="ver">Versi terbaru · Android 8.0+</small>
-    </a>
-  </div>
+<body class="sub" data-app="NinoNime" data-repo="Rexxaply/Rexxaply-NinoNime-Android">
+<div class="backdrop" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div></div>
+<header class="topbar">
+  <a class="brand" href="../../" aria-label="ninokuu.site, ke beranda"><img src="../../img/ninonime.png" alt="" width="34" height="34"><span>NinoNime</span></a>
+  <a class="home" href="../../"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Beranda</a>
+</header>
+<main class="sheet wide">
+    <div class="mark"><img src="../../img/ninonime.png" alt="NinoNime" width="92" height="92"><span class="badge up" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></span></div>
+    <span class="pill-tag" id="tag">Aplikasi Android</span>
+    <h1 id="ver">Unduh NinoNime</h1>
+    <p class="msg" id="sub">Nonton anime, donghua, drama, dan film dalam satu aplikasi. Gratis dan ringan.</p>
+    <a class="btn primary" id="dl" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span id="dlt">Unduh NinoNime</span></a>
+    <p class="meta" id="meta"></p>
 
-  <div class="card" id="newCard" hidden>
-    <h2>Yang baru</h2>
-    <ul id="notes"></ul>
-  </div>
+    <section class="box" id="newCard" hidden>
+      <h2>Yang baru</h2>
+      <ul class="notes" id="notes"></ul>
+    </section>
 
-  <div class="card">
-    <h2>Cara pasang</h2>
-    <ol>
-      <li>Unduh berkas APK di atas.</li>
-      <li>Buka berkasnya. Jika diminta, izinkan pemasangan dari browser yang kamu pakai.</li>
-      <li>Ketuk Pasang, lalu buka NinoNime dan masuk dengan akunmu.</li>
-    </ol>
-    <p class="note">Sudah punya aplikasinya? Pembaruan muncul otomatis di dalam aplikasi.</p>
-  </div>
+    <section class="box">
+      <h2>Cara memasang</h2>
+      <ol class="steps">
+        <li><b>Ketuk "Unduh NinoNime"</b> sekali, lalu tunggu sampai unduhan selesai.</li>
+        <li><b>Buka file ninonime.apk</b> dari notifikasi unduhan atau folder <i>Download</i>.</li>
+        <li>Ketuk <b>"Pasang"</b> (atau "Instal"). Bila diminta, izinkan pemasangan dari browser yang kamu pakai. Bila Play Protect bertanya, pilih <b>"Detail lainnya" → "Tetap instal"</b>.</li>
+      </ol>
+      <p class="safe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Pembaruan menimpa versi lama, tidak perlu menghapus aplikasinya. Datamu tidak hilang.</span></p>
+    </section>
 
-  <footer>NinoNime · bagian dari keluarga Ninokuu</footer>
-</div>
-<script>
-/* Versi dan catatan diambil dari update.json rilis terbaru; bila gagal, tombol tetap berfungsi tanpa keterangan versi. */
-fetch("https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/update.json", { cache: "no-store" })
-  .then(function (r) { return r.ok ? r.json() : null; })
-  .then(function (j) {
-    if (!j) return;
-    if (j.version) document.getElementById("ver").textContent = "Versi " + j.version + " · Android 8.0+";
-    var n = (j.notes || []).slice(0, 10);
-    if (!n.length) return;
-    var ul = document.getElementById("notes");
-    n.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
-    document.getElementById("newCard").hidden = false;
-  })
-  .catch(function () {});
-</script>
+    <a class="btn ghost" id="open" href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.ninonime.app;S.browser_fallback_url=https%3A%2F%2Fninokuu.site%2F%23download;end"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Sudah terpasang? Buka NinoNime</a>
+    <div class="hint" id="hint" hidden>Aplikasi tidak terbuka? Pastikan Unduh NinoNime sudah terpasang, atau <a href="../../#download">unduh aplikasinya di sini</a>.</div>
+</main>
+<footer class="sub-foot"><a href="../../syarat/">Syarat &amp; Ketentuan</a> · © Ninokuu</footer>
+<script type="module" src="../../js/pages/update.js"></script>
 </body>
 </html>
