@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ninonime.app",
+      "sha256_cert_fingerprints": ["6F:16:7D:C8:80:05:D2:67:DC:9A:73:4F:91:84:A8:C7:B0:4F:EE:DD:F4:C9:1B:AF:DD:C0:ED:62:4B:E7:CC:F4"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ninonime.dev",
+      "sha256_cert_fingerprints": ["6F:16:7D:C8:80:05:D2:67:DC:9A:73:4F:91:84:A8:C7:B0:4F:EE:DD:F4:C9:1B:AF:DD:C0:ED:62:4B:E7:CC:F4"]
+    }
+  }
+]
