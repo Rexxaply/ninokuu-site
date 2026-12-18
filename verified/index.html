@@ -5,31 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Email terverifikasi · Ninokuu</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#FFE5DE">
+<meta name="theme-color" content="#F6FAFD">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
-<link rel="icon" href="../img/favicon.png">
+<link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="../css/base.css">
-<link rel="stylesheet" href="../css/nav.css">
-<link rel="stylesheet" href="../css/page.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="/css/site.css">
 </head>
-<body class="sub" data-app="Ninokuu">
-<div class="backdrop" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div></div>
-<header class="topbar">
-  <a class="brand" href="../" aria-label="ninokuu.site, ke beranda"><img src="../img/ninokuu.png" alt="" width="34" height="34"><span>Ninokuu</span></a>
-  <a class="home" href="../"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Beranda</a>
+<body data-app="Ninokuu">
+<div class="bg short" aria-hidden="true"><i class="b1" data-depth="0.35"></i><i class="b2" data-depth="0.2"></i><i class="b3" data-depth="0.45"></i></div>
+<header class="top wrap">
+  <a class="brand" href="/" aria-label="Ninokuu, ke beranda"><img src="/img/ninokuu.png" alt="" width="32" height="32">Ninokuu</a>
+  <nav aria-label="Utama"><a href="/">Beranda</a></nav>
 </header>
-<main class="sheet">
-    <div class="mark"><img src="../img/ninokuu.png" alt="Ninokuu" width="92" height="92"><span class="badge" id="badge" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></div>
-    <h1 id="ttl">Email berhasil diverifikasi</h1>
-    <p class="msg" id="msg">Akun Ninokuu-mu sudah aktif. Kembali ke aplikasi lalu masuk dengan email dan password-mu.</p>
-    <a class="btn primary" id="open" href="ninokuu://verified"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span>Kembali ke Ninokuu</span></a>
-    <a class="link" id="web" href="https://rexxaply.github.io/NinoKuu-Manga/#/more">Lanjut di versi web</a>
-    <div class="hint" id="hint" hidden>Aplikasi tidak terbuka? Pastikan Ninokuu versi terbaru sudah terpasang, atau <a href="../#download">unduh aplikasinya di sini</a>.</div>
+<main class="center">
+  <section class="card">
+    <span class="badge" id="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span>
+    <h1 class="in d1" id="ttl">Email berhasil diverifikasi</h1>
+    <p class="msg in d2" id="msg">Akun Ninokuu-mu sudah aktif. Kembali ke aplikasi lalu masuk dengan email dan password-mu.</p>
+    <a class="btn primary block in d3" id="open" href="ninokuu://verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span>Kembali ke Ninokuu</span></a>
+    <a class="small" id="web" href="https://rexxaply.github.io/NinoKuu-Manga/#/more">Atau buka Ninokuu versi web</a>
+    <p class="hint" id="hint" hidden>Aplikasi tidak terbuka? Pastikan Ninokuu versi terbaru sudah terpasang, atau <a href="/update/">unduh aplikasinya di sini</a>.</p>
+  </section>
 </main>
-<footer class="sub-foot"><a href="../syarat/">Syarat &amp; Ketentuan</a> · <a href="../privasi/">Kebijakan Privasi</a> · © Ninokuu</footer>
-<script type="module" src="../js/pages/verified.js"></script>
+<footer class="foot center">
+  <div class="wrap">
+    <span>© 2026 Ninokuu</span>
+    <nav aria-label="Kaki"><a href="/privasi/">Kebijakan Privasi</a><a href="/syarat/">Syarat &amp; Ketentuan</a></nav>
+  </div>
+</footer>
+<script type="module" src="/js/site.js"></script>
+<script type="module" src="/js/pages/verified.js"></script>
 </body>
 </html>

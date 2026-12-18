@@ -3,32 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NinoNime</title>
+<title>NinoNime · Ninokuu</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#FFE5DE">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
-<link rel="icon" href="/img/ninonime.png">
+<meta name="theme-color" content="#F6FAFD">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="/css/base.css">
-<link rel="stylesheet" href="/css/nav.css">
-<link rel="stylesheet" href="/css/page.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="/css/site.css">
 </head>
-<body class="sub">
-<div class="backdrop" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div></div>
-<header class="topbar">
-  <a class="brand" href="/" aria-label="ninokuu.site, ke beranda"><img src="/img/ninonime.png" alt="" width="34" height="34"><span>NinoNime</span></a>
+<body>
+<div class="bg short" aria-hidden="true"><i class="b1" data-depth="0.35"></i><i class="b2" data-depth="0.2"></i><i class="b3" data-depth="0.45"></i></div>
+<header class="top wrap">
+  <a class="brand" href="/" aria-label="Ninokuu, ke beranda"><img src="/img/ninokuu.png" alt="" width="32" height="32">Ninokuu</a>
+  <nav aria-label="Utama"><a href="/">Beranda</a></nav>
 </header>
-<main class="sheet">
-  <div class="mark"><img src="/img/ninonime.png" alt="NinoNime" width="92" height="92"></div>
-  <span class="pill-tag" id="tag">Profil NinoNime</span>
-  <h1 id="h">Membuka profil…</h1>
-  <p class="msg" id="msg">Membuka aplikasi NinoNime. Kalau belum terbuka, ketuk tombol di bawah.</p>
-  <a class="btn primary" id="open" href="/"><span id="openT">Buka di aplikasi</span></a>
-  <a class="btn ghost" id="dl" href="/ninonime/download"><span>Belum punya aplikasi? Unduh NinoNime</span></a>
+<main class="center">
+  <section class="card">
+    <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>
+    <span class="kicker in" id="tag">Profil NinoNime</span>
+    <h1 class="in d1" id="h">Membuka profil…</h1>
+    <p class="msg in d2" id="msg">Membuka aplikasi NinoNime. Kalau belum terbuka, ketuk tombol di bawah.</p>
+    <a class="btn primary block in d3" id="open" href="/"><span id="openT">Buka di aplikasi</span></a>
+    <a class="btn ghost block in d3" id="dl" href="/ninonime/download/"><span>Belum punya aplikasinya? Unduh NinoNime</span></a>
+  </section>
 </main>
-<footer class="sub-foot"><a href="/syarat/">Syarat &amp; Ketentuan</a> · © Ninokuu</footer>
+<footer class="foot center">
+  <div class="wrap">
+    <span>© 2026 Ninokuu</span>
+    <nav aria-label="Kaki"><a href="/privasi/">Kebijakan Privasi</a><a href="/syarat/">Syarat &amp; Ketentuan</a></nav>
+  </div>
+</footer>
+<script type="module" src="/js/site.js"></script>
 <script type="module" src="/js/pages/profile-link.js"></script>
 </body>
 </html>

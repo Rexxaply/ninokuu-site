@@ -3,226 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ninokuu · Baca manga, manhwa &amp; manhua</title>
-<meta name="description" content="Ninokuu, aplikasi Android untuk membaca manga, manhwa, dan manhua. Gratis, ringan, dengan gulir otomatis, koleksi, dan notifikasi chapter baru.">
-<meta name="theme-color" content="#FFE5DE">
-<meta property="og:title" content="Ninokuu">
-<meta property="og:description" content="Baca manga, manhwa, dan manhua dalam satu aplikasi Android.">
-<meta property="og:image" content="https://ninokuu.site/icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; object-src 'none'; form-action 'none'">
-<link rel="icon" href="img/favicon.png">
+<title>Ninokuu · NinoNime, nonton anime dan baca manga</title>
+<meta name="description" content="NinoNime dari Ninokuu: jadwal dan episode anime, plus baca manga, dalam satu aplikasi Android.">
+<meta name="theme-color" content="#F6FAFD">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/nav.css">
-<link rel="stylesheet" href="css/hero.css">
-<link rel="stylesheet" href="css/ninonime.css">
-<link rel="stylesheet" href="css/demo.css">
-<link rel="stylesheet" href="css/phone.css">
-<link rel="stylesheet" href="css/download.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-
-<!-- latar berlapis: bergerak lebih lambat dari halaman (parallax) -->
-<div class="backdrop" aria-hidden="true">
-  <div class="glow g1" data-depth="-0.18"></div>
-  <div class="glow g2" data-depth="-0.32"></div>
-  <div class="glow g3" data-depth="-0.10"></div>
-  <div class="grain"></div>
-</div>
-
-<!-- satu-satunya navigasi: menempel di atas, menggulung ke bagian yang dipilih tanpa pindah halaman -->
-<header class="nav" id="nav">
-  <a class="brand" href="#beranda" data-go="beranda" aria-label="Ninokuu, ke Beranda">
-    <img src="img/ninokuu.png" alt="" width="34" height="34">
-    <span>Ninokuu</span>
-  </a>
-  <nav class="links" aria-label="Navigasi utama">
-    <span class="pill" aria-hidden="true"></span>
-    <a href="#beranda" data-go="beranda" aria-current="true">Beranda</a>
-    <a href="#demo" data-go="demo">Demo</a>
-    <a href="#download" data-go="download">Download</a>
-  </nav>
+<div class="bg" aria-hidden="true"><i class="b1" data-depth="0.35"></i><i class="b2" data-depth="0.2"></i><i class="b3" data-depth="0.45"></i><i class="b4" data-depth="0.15"></i><i class="b5" data-depth="0.3"></i></div>
+<header class="top wrap">
+  <a class="brand" href="/" aria-label="Ninokuu, ke beranda"><img src="/img/ninokuu.png" alt="" width="32" height="32">Ninokuu</a>
+  <nav aria-label="Utama"><a href="/" aria-current="page">Beranda</a><a href="/privasi/">Privasi</a><a href="/syarat/">Ketentuan</a></nav>
 </header>
-
 <main>
-  <!-- BERANDA -->
-  <section class="hero" id="beranda" aria-labelledby="hero-t">
-    <div class="hero-copy reveal">
-      <p class="eyebrow"><span class="dot"></span>Aplikasi Android · Gratis</p>
-      <h1 id="hero-t">Baca manga, manhwa, dan manhua <em>tanpa ribet.</em></h1>
-      <p class="lead">Ninokuu mengumpulkan komik dari banyak sumber ke satu tempat. Simpan ke koleksi, dapat kabar chapter baru, lalu baca dengan gulir otomatis.</p>
-      <div class="cta">
-        <a class="btn primary" href="#download" data-go="download">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-          Unduh untuk Android
-        </a>
-        <a class="btn ghost" href="#demo" data-go="demo">Coba demonya</a>
+  <section class="hero wrap" id="download">
+    <div class="hero-text">
+      <div class="app-id in"><img src="/img/ninonime.png" alt="Ikon NinoNime" width="56" height="56"><div><b>NinoNime</b><span>Nonton anime dan baca manga · dari Ninokuu</span></div></div>
+      <h1 class="in d1">Tonton anime. Baca manga. Satu aplikasi.</h1>
+      <p class="lead in d2">NinoNime sekarang punya dua mode: Tonton untuk jadwal dan episode anime, Baca untuk manga dari Ninokuu. Satu akun, satu koleksi, kabar episode dan chapter baru di satu tempat.</p>
+      <div class="actions in d3">
+        <a class="btn primary" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Unduh untuk Android</a>
+        <a class="btn ghost" href="#fitur">Lihat fitur</a>
       </div>
-      <p class="hero-meta" data-meta>Rilis terbaru dari GitHub</p>
+      <p class="fine in d4">Gratis · Android 8 ke atas · Akses dengan undangan · <a href="/ninonime/download/">Cara memasang</a></p>
     </div>
-
-    <div class="hero-art" aria-hidden="true">
-      <div class="layer page p1" data-depth="0.10" data-tilt="10"><div class="panels"><i></i><i></i><i></i><i></i></div></div>
-      <div class="layer page p2" data-depth="0.22" data-tilt="18"><div class="panels"><i></i><i></i><i></i></div></div>
-      <div class="layer page p3" data-depth="0.36" data-tilt="26"><div class="panels"><i></i><i></i><i></i><i></i><i></i></div></div>
-      <div class="layer app-tile" data-depth="0.48" data-depth-m="0.30" data-tilt="34"><img src="img/ninokuu.png" alt=""></div>
-      <div class="layer app-tile nn-tile" data-depth="0.40" data-depth-m="0.85" data-tilt="28"><img src="img/ninonime.png" alt=""></div>
-      <div class="layer chip c3" data-depth="0.58" data-tilt="40">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg>
-        <span><b>NinoNime</b> · sudah rilis</span>
-      </div>
-      <div class="layer chip c1" data-depth="0.62" data-tilt="44">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
-        <span><b>Chapter baru</b> · 2 menit lalu</span>
-      </div>
-      <div class="layer chip c2" data-depth="0.54" data-tilt="38">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
-        <span><b>Gulir otomatis</b> aktif</span>
-      </div>
-    </div>
-
-    <a class="scroll-cue" href="#demo" data-go="demo" aria-label="Gulir ke demo">
-      <span></span>
-    </a>
-  </section>
-
-  <!-- NINONIME (bagian dari Beranda): aplikasi saudara, sudah rilis -->
-  <section class="nn" id="ninonime" aria-labelledby="nn-t">
-    <div class="nn-card reveal">
-      <div class="nn-copy">
-        <p class="nn-tag"><span class="dot"></span>Sudah tersedia</p>
-        <h2 id="nn-t">Kenalan dengan <span class="nn-name">Nino<b>Nime</b></span></h2>
-        <p class="nn-lead">Saudara baru Ninokuu untuk nonton anime. Satu akun untuk keduanya, jadi kamu tinggal masuk dan lanjut.</p>
-        <ul class="nn-list">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Jadwal tayang mingguan dalam WIB</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>Info anime, episode, dan anime terkait</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/></svg>Koleksi dan pengingat episode baru</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg>Masuk dengan akun Ninokuu-mu</li>
-        </ul>
-        <div class="nn-cta">
-          <a class="btn primary" id="dl-nn-top" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Unduh NinoNime</span></a>
-          <a class="nn-more" href="#download" data-go="download">Lihat di Download</a>
-        </div>
-      </div>
-      <div class="nn-art" aria-hidden="true">
-        <div class="nn-ring r1" data-depth-local="0.05"></div>
-        <div class="nn-ring r2" data-depth-local="0.10"></div>
-        <img class="nn-mark" src="img/ninonime-mark.png" alt="" width="520" height="444" data-depth-local="0.16">
-      </div>
-    </div>
-  </section>
-
-  <!-- DEMO -->
-  <section class="demo" id="demo" aria-labelledby="demo-t">
-    <header class="sec-head reveal">
-      <p class="eyebrow"><span class="dot"></span>Demo aplikasi</p>
-      <h2 id="demo-t">Coba Ninokuu <em>langsung dari sini.</em></h2>
-      <p class="lead">Ketuk layar ponsel di bawah, atau pilih fiturnya. Semua judul komik di demo ini fiktif.</p>
-    </header>
-
-    <div class="demo-grid">
-      <div class="phone-col">
-        <div class="phone-float" data-depth-local="0.06">
-          <div class="phone" id="phone" aria-label="Demo interaktif aplikasi Ninokuu">
-            <div class="notch" aria-hidden="true"></div>
-            <div class="screen" id="screen"></div>
-            <nav class="tabbar" id="tabbar" aria-label="Tab aplikasi demo"></nav>
+    <div class="phone-wrap" data-depth="-0.08">
+      <div class="in d5">
+        <div class="phone" role="img" aria-label="Layar aplikasi NinoNime berganti antara mode Tonton (jadwal anime) dan mode Baca (manga)">
+          <div class="screen">
+            <div class="seg"><i></i><span class="sa">Tonton</span><span class="sb">Baca</span></div>
+            <div class="layers">
+              <div class="layer a">
+                <div class="scr-h"><small>Jumat, 18 Desember</small><b>Jadwal</b></div>
+                <div class="days"><span>Kam</span><span class="on">Jum</span><span>Sab</span><span>Min</span></div>
+                <div class="rows">
+                <div class="row"><time>19.00</time><span class="cv"></span><span class="ln"><i style="width:85%"></i><i></i></span></div>
+                <div class="row hl"><time>21.30</time><span class="cv"></span><span class="ln"><i style="width:70%"></i><i></i></span></div>
+                <div class="row"><time>22.00</time><span class="cv"></span><span class="ln"><i style="width:78%"></i><i></i></span></div>
+                <div class="row"><time>23.30</time><span class="cv"></span><span class="ln"><i style="width:62%"></i><i></i></span></div>
+                </div>
+                <div class="toast"><svg viewBox="0 0 24 24" fill="none" stroke="#7CC4F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Episode baru sudah tayang</div>
+              </div>
+              <div class="layer b">
+                <div class="scr-h"><small>Mode Baca · Ninokuu</small><b>Lanjut baca</b></div>
+                <div class="resume"><span class="cv"></span><span class="ln"><i style="width:90%"></i><small>Chapter 112 · hal. 18</small><span class="prog"><i></i></span></span></div>
+                <b>Chapter baru di koleksimu</b>
+                <div class="shelf"><div>Ch. 87</div><div>Ch. 240</div><div>Ch. 15</div></div>
+                <div class="toast"><svg viewBox="0 0 24 24" fill="none" stroke="#7CC4F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg>Chapter baru sudah rilis</div>
+              </div>
+            </div>
           </div>
         </div>
-        <p class="phone-hint" aria-hidden="true">Ketuk sampul untuk membuka pembaca</p>
       </div>
-
-      <ol class="features" id="features">
-        <li class="feat reveal" data-screen="home">
-          <button type="button">
-            <span class="f-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg></span>
-            <span class="f-tx"><b>Beranda yang langsung ke intinya</b><span>Lanjutkan bacaan terakhir, lihat Top 10 hari ini, dan chapter yang baru rilis.</span></span>
-          </button>
-        </li>
-        <li class="feat reveal" data-screen="search">
-          <button type="button">
-            <span class="f-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-            <span class="f-tx"><b>Satu pencarian, banyak sumber</b><span>Cari judul dari beberapa sumber komik sekaligus, lalu saring manga, manhwa, atau manhua.</span></span>
-          </button>
-        </li>
-        <li class="feat reveal" data-screen="fav">
-          <button type="button">
-            <span class="f-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/></svg></span>
-            <span class="f-tx"><b>Koleksi dan lonceng chapter baru</b><span>Simpan sampai 10.000 judul. Pasang lonceng, dan Ninokuu memberi kabar saat chapter baru keluar.</span></span>
-          </button>
-        </li>
-        <li class="feat reveal" data-screen="reader">
-          <button type="button">
-            <span class="f-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span>
-            <span class="f-tx"><b>Pembaca dengan gulir otomatis</b><span>Atur kecepatannya, jeda dengan satu ketukan, dan hemat kuota dengan halaman yang lebih ringan.</span></span>
-          </button>
-        </li>
-        <li class="feat reveal" data-screen="more">
-          <button type="button">
-            <span class="f-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.4 4.2 1 6L12 16.8 6.7 19.6l1-6L3.3 9.4l6-.9z"/></svg></span>
-            <span class="f-tx"><b>Level, rank, dan rekap bacaan</b><span>Kumpulkan EXP setiap membaca, jaga streak harian, dan bagikan rekap bacaanmu.</span></span>
-          </button>
-        </li>
-      </ol>
     </div>
   </section>
 
-  <!-- DOWNLOAD -->
-  <section class="dl" id="download" aria-labelledby="dl-t">
-    <header class="sec-head reveal">
-      <p class="eyebrow"><span class="dot"></span>Download</p>
-      <h2 id="dl-t">Pasang Ninokuu <em>di HP Android-mu.</em></h2>
-      <p class="lead">Gratis dan tanpa iklan yang mengganggu. Versi baru bisa dipasang di atas versi lama tanpa kehilangan koleksi.</p>
-    </header>
+  <div class="band-soft">
+    <section class="modes wrap" id="fitur">
+      <div class="sec-h reveal">
+        <h2>Dua mode dalam satu aplikasi</h2>
+        <p>Pindah antara anime dan manga dengan satu ketukan, tanpa keluar dari aplikasi.</p>
+      </div>
+      <div class="mode-grid">
+        <article class="mode reveal">
+          <div class="mode-h"><img src="/img/ninonime.png" alt="" width="52" height="52"><div><small>Mode Tonton</small><h3>Anime</h3></div></div>
+          <ul>
+              <li><b>Jadwal dalam WIB</b>Jam tayang per hari dalam seminggu, sudah dalam waktu Indonesia barat.</li>
+              <li><b>Favorit dan riwayat tonton</b>Simpan judul yang kamu ikuti dan lanjutkan dari episode terakhir.</li>
+              <li><b>Kabar episode baru</b>Notifikasi saat episode dari favoritmu sudah tayang.</li>
+          </ul>
+        </article>
+        <article class="mode reveal">
+          <div class="mode-h"><img src="/img/ninokuu.png" alt="" width="52" height="52"><div><small>Mode Baca · Ninokuu</small><h3>Manga</h3></div></div>
+          <ul>
+              <li><b>Koleksi manga</b>Simpan manga yang kamu ikuti dan lanjutkan dari halaman terakhir yang kamu baca.</li>
+              <li><b>Kabar chapter baru</b>Notifikasi saat chapter baru dari koleksimu rilis.</li>
+              <li><b>Unduh untuk dibaca nanti</b>Simpan chapter di HP supaya bisa dibaca tanpa sinyal.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="one reveal"><b>Satu akun untuk keduanya</b><span>Menonton dan membaca sama-sama menambah EXP. Level, koin, login harian, dan profilmu dihitung bersama.</span></div>
+    </section>
+  </div>
 
-    <div class="apps">
-      <article class="app live reveal">
-        <img class="app-ic" src="img/ninokuu.png" alt="Ikon aplikasi Ninokuu" width="88" height="88">
-        <div class="app-tx">
-          <h3>Ninokuu</h3>
-          <p>Baca manga, manhwa &amp; manhua</p>
-          <p class="app-meta" data-meta>Rilis terbaru dari GitHub</p>
-        </div>
-        <a class="btn primary wide" id="dl-btn" href="https://github.com/Rexxaply/NinoKuu-Manga/releases/download/apk-terbaru/ninokuu.apk" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-          <span id="dl-txt">Unduh APK</span>
-        </a>
-      </article>
-
-      <article class="app live reveal">
-        <img class="app-ic" src="img/ninonime.png" alt="Ikon aplikasi NinoNime" width="88" height="88">
-        <div class="app-tx">
-          <h3>NinoNime</h3>
-          <p>Aplikasi nonton anime</p>
-          <p class="app-meta" data-meta-nn>Rilis terbaru dari GitHub</p>
-        </div>
-        <a class="btn primary wide" id="dl-btn-nn" href="https://github.com/Rexxaply/Rexxaply-NinoNime-Android/releases/download/apk-terbaru/ninonime.apk" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-          <span id="dl-txt-nn">Unduh APK</span>
-        </a>
-      </article>
-    </div>
-
-    <div class="guide reveal">
-      <h3>Cara memasang</h3>
-      <ol>
-        <li><b>Ketuk "Unduh APK"</b> dan tunggu sampai unduhan selesai. Cukup sekali ketuk.</li>
-        <li><b>Buka file APK-nya</b> (ninokuu.apk atau ninonime.apk) dari notifikasi unduhan atau folder <i>Download</i>.</li>
-        <li>Bila muncul peringatan, <b>izinkan "Instal aplikasi tidak dikenal"</b> untuk browser yang kamu pakai. Ninokuu dan NinoNime belum ada di Play Store.</li>
-        <li>Bila Play Protect bertanya, pilih <b>"Detail lainnya" → "Tetap instal"</b>.</li>
-        <li><b>Ketuk Instal</b>, lalu buka Ninokuu. Koleksi, riwayat, dan akunmu tetap aman saat memperbarui.</li>
-      </ol>
-      <p class="agree">Dengan mengunduh dan memasang Ninokuu, kamu menyetujui <a href="syarat/">Syarat &amp; Ketentuan</a> dan <a href="privasi/">Kebijakan Privasi</a>.</p>
-      <p class="sha" id="sha" hidden></p>
+  <section class="access wrap">
+    <h2 class="reveal">Cara masuk</h2>
+    <div class="reveal">
+      <p>Masuk dengan email, username, atau akun Google. Akun Ninokuu yang sudah ada bisa langsung dipakai, termasuk koleksi manganya.</p>
+      <p>NinoNime hanya untuk pengguna yang diundang pemilik. Setelah daftar, minta keypass lewat bot WhatsApp di dalam aplikasi.</p>
+      <p>Satu-satunya tempat resmi untuk mengunduh aplikasi ini adalah ninokuu.site.</p>
     </div>
   </section>
 </main>
-
 <footer class="foot">
-  <p>© Ninokuu · <a href="syarat/">Syarat &amp; Ketentuan</a> · <a href="privasi/">Kebijakan Privasi</a></p>
+  <div class="wrap">
+    <span>© 2026 Ninokuu</span>
+    <nav aria-label="Kaki"><a href="/privasi/">Kebijakan Privasi</a><a href="/syarat/">Syarat &amp; Ketentuan</a></nav>
+  </div>
 </footer>
-
-<script type="module" src="js/main.js"></script>
+<script type="module" src="/js/site.js"></script>
 </body>
 </html>
