@@ -10,6 +10,7 @@ if (!m) {
   $("open").href = "/";
   $("openT").textContent = "Ke beranda";
   $("dl").hidden = true;
+  if ($("badge")) $("badge").hidden = true;
 } else {
   const code = m[1].toLowerCase();
   const android = /android/i.test(navigator.userAgent);
