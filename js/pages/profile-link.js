@@ -1,12 +1,12 @@
-// Tautan bagikan profil NinoNime: https://ninokuu.site/ninonime/u/<kode>. Dilayani lewat 404.html (GitHub Pages tanpa rewrite).
+// Tautan bagikan profil NinoNime: https://ninokuu.id/ninonime/u/<kode>. Dilayani lewat 404.html (GitHub Pages tanpa rewrite).
 // Android: buka aplikasi di profil itu; bila belum terpasang, Chrome membawa pengguna ke halaman unduh.
 const m = location.pathname.match(/\/ninonime\/u\/([0-9a-f]{12})\/?$/i);
-const FALLBACK = "https://ninokuu.site/ninonime/download";
+const FALLBACK = "https://ninokuu.id/ninonime/download";
 const $ = (id) => document.getElementById(id);
 if (!m) {
   $("tag").textContent = "404";
   $("h").textContent = "Halaman tidak ditemukan";
-  $("msg").textContent = "Alamat ini tidak ada di ninokuu.site.";
+  $("msg").textContent = "Alamat ini tidak ada di ninokuu.id.";
   $("open").href = "/";
   $("openT").textContent = "Ke beranda";
   $("dl").hidden = true;

@@ -16,7 +16,7 @@ btn.addEventListener("click", (e) => {
 function notYet() {
   $("tag").textContent = "Segera hadir";
   $("ver").textContent = APP + " belum dirilis";
-  $("sub").textContent = "Belum ada versi yang bisa diunduh. Pantau ninokuu.site untuk kabar peluncurannya.";
+  $("sub").textContent = "Belum ada versi yang bisa diunduh. Pantau ninokuu.id untuk kabar peluncurannya.";
   btn.classList.add("disabled"); btn.classList.remove("primary");
   btn.setAttribute("aria-disabled", "true"); btn.removeAttribute("href");
   txt.textContent = "Belum tersedia";

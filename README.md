@@ -1,6 +1,6 @@
-# ninokuu.site
+# ninokuu.id
 
-Situs NinoNime dari Ninokuu (GitHub Pages, domain ninokuu.site). NinoNime: nonton anime dan baca manga (Mode Baca Ninokuu) dalam satu aplikasi Android.
+Situs NinoNime dari Ninokuu (GitHub Pages, domain ninokuu.id). NinoNime: nonton anime dan baca manga (Mode Baca Ninokuu) dalam satu aplikasi Android.
 
 - `index.html` beranda; `privasi/`, `syarat/` dokumen.
 - Halaman tautan dari aplikasi: `ninonime/{resetpassword,verified,update,download}/` dan versi Ninokuu lama `resetpassword/`, `verified/`, `update/`. `404.html` juga melayani tautan profil `/ninonime/u/<kode>`.

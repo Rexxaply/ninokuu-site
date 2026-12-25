@@ -1,4 +1,4 @@
-/* ninokuu.site — tampilan bersama semua halaman. Terang (biru langit) dan gelap (grid + cahaya biru).
+/* ninokuu.id — tampilan bersama semua halaman. Terang (biru langit) dan gelap (grid + cahaya biru).
    Tema: atribut data-theme di <html> (diset js/theme.js dari pilihan pengguna); tanpa pilihan ikut tema sistem. */
 :root {
   color-scheme: light;

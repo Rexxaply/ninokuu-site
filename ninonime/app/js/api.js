@@ -65,9 +65,9 @@ async function accessToken() {
   return refreshing;
 }
 export async function signIn(email, password) { setSession(await authCall("/token?grant_type=password", { email: email.trim(), password })); return session; }
-const RESET_URL = String(C.RESET_URL || "https://ninokuu.site/ninonime/resetpassword/");
-const VERIFY_URL = String(C.VERIFY_URL || "https://ninokuu.site/ninonime/verified/");
-// "Lupa password?": mengirim tautan reset ke email (halaman reset NinoNime di ninokuu.site/ninonime/resetpassword/; akunnya tetap satu dengan Ninokuu)
+const RESET_URL = String(C.RESET_URL || "https://ninokuu.id/ninonime/resetpassword/");
+const VERIFY_URL = String(C.VERIFY_URL || "https://ninokuu.id/ninonime/verified/");
+// "Lupa password?": mengirim tautan reset ke email (halaman reset NinoNime di ninokuu.id/ninonime/resetpassword/; akunnya tetap satu dengan Ninokuu)
 export async function recover(email) { await authCall("/recover?redirect_to=" + encodeURIComponent(RESET_URL), { email: email.trim() }); }
 export async function signUp(email, password, username = "") {
   const r = await authCall("/signup?redirect_to=" + encodeURIComponent(VERIFY_URL), { email: email.trim(), password, ...(username ? { data: { nn_username: username } } : {}) });
