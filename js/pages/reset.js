@@ -1,11 +1,10 @@
 // Halaman "Buat password baru" dari tautan lupa password Supabase (#access_token=…&type=recovery).
 // Token hanya disimpan di memori halaman, langsung dihapus dari alamat, dan dicabut setelah password disimpan.
-// Dua server: utama (sendiri) dan cadangan (Cloud). Server dipilih dari penerbit token (klaim "iss" di JWT);
-// token tidak diverifikasi di sini, server tujuan yang menolaknya bila palsu.
+// Server dipilih dari penerbit token (klaim "iss" di JWT); penerbit yang tidak ada di SERVERS selalu diarahkan ke entri pertama.
+// Token tidak diverifikasi di sini, server tujuan yang menolaknya bila palsu. Menambah server = tambahkan juga di connect-src kedua halaman resetpassword.
 import { $, cfg, takeParams, markError, hintIfNotOpened, ICON_OK } from "./common.js";
 
 const SERVERS = [
-  { url: "https://panel.ninokuu.site", key: "sb_publishable_uXYQxNec4Lp46GcWlm2phf_5vK4c5pC" },
   { url: "https://ocersqyrztzegwzjvvoh.supabase.co", key: "sb_publishable_RsXtbJpTDEISJ-q6pKeXdg_oiYaVQa9" },
 ];
 function pick(t) {
