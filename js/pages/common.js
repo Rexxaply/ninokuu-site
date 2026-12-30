@@ -29,3 +29,19 @@ export function hintIfNotOpened(link, hint) {
     document.addEventListener("visibilitychange", () => { if (document.hidden) clearTimeout(t); }, { once: true });
   });
 }
+
+/**
+ * Di Windows tombol [link] membuka NinoNime PC (tautan ninonime:// didaftarkan pemasangnya); di HP tautan bawaannya dibiarkan.
+ * [ask]: langsung tawarkan membukanya, tanpa menunggu tombolnya diklik. Hanya di Chrome dan Edge, karena browser lain bisa mengganti halaman ini dengan
+ * halaman galat bila NinoNime belum terpasang.
+ */
+export function openOnPc(link, hint, ask) {
+  if (cfg.app !== "NinoNime" || !/Windows NT/.test(navigator.userAgent)) return;
+  link.href = "ninonime://masuk";
+  hint.innerHTML = 'NinoNime tidak terbuka? Buka dari menu Start, lalu masuk di sana. Belum memasangnya? <a href="/ninonime/download/#windows">Unduh versi Windows</a>.';
+  if (!link.hidden) hint.hidden = false;
+  if (!ask || !navigator.userAgentData) return;
+  // sesudah halamannya tampil, supaya kabar berhasilnya terbaca dulu
+  const go = () => setTimeout(() => { location.href = link.href; }, 900);
+  if (document.readyState === "complete") go(); else addEventListener("load", go, { once: true });
+}

@@ -2,7 +2,7 @@
 // Token hanya disimpan di memori halaman, langsung dihapus dari alamat, dan dicabut setelah password disimpan.
 // Server dipilih dari penerbit token (klaim "iss" di JWT); penerbit yang tidak ada di SERVERS selalu diarahkan ke entri pertama.
 // Token tidak diverifikasi di sini, server tujuan yang menolaknya bila palsu. Menambah server = tambahkan juga di connect-src kedua halaman resetpassword.
-import { $, cfg, takeParams, markError, hintIfNotOpened, ICON_OK } from "./common.js";
+import { $, cfg, takeParams, markError, hintIfNotOpened, openOnPc, ICON_OK } from "./common.js?v=becfc587";
 
 const SERVERS = [
   { url: "https://ocersqyrztzegwzjvvoh.supabase.co", key: "sb_publishable_RsXtbJpTDEISJ-q6pKeXdg_oiYaVQa9" },
@@ -26,6 +26,8 @@ function done(ok, title, msg) {
   $("msg").textContent = msg;
   $("open").hidden = false;
   if ($("web")) $("web").hidden = false;
+  if (!ok && cfg.openErr) $("open").href = cfg.openErr;
+  openOnPc($("open"), $("hint"), false);
 }
 
 const err = q.get("error_description") || q.get("error");
@@ -34,7 +36,6 @@ if (err || !token) {
   done(false, expired ? "Tautan sudah tidak berlaku" : "Tautan bermasalah",
     expired ? `Tautan reset password ini sudah kedaluwarsa atau sudah pernah dipakai. Minta tautan baru dari aplikasi lewat ${AGAIN}`
       : "Terjadi masalah: " + String(err).replace(/\+/g, " "));
-  if (cfg.openErr) $("open").href = cfg.openErr;
 } else {
   $("f").hidden = false;
   $("pw").focus();

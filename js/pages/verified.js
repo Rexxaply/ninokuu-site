@@ -1,5 +1,5 @@
 // Halaman "Email berhasil diverifikasi". Token dari Supabase tidak dipakai di sini, hanya dihapus dari alamat.
-import { $, cfg, takeParams, markError, hintIfNotOpened } from "./common.js";
+import { $, cfg, takeParams, markError, hintIfNotOpened, openOnPc } from "./common.js?v=becfc587";
 
 const q = takeParams();
 const err = q.get("error_description") || q.get("error");
@@ -12,3 +12,4 @@ if (err) {
     : "Terjadi masalah saat memverifikasi email: " + err.replace(/\+/g, " ");
 }
 hintIfNotOpened($("open"), $("hint"));
+openOnPc($("open"), $("hint"), !err);
