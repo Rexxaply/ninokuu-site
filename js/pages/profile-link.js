@@ -3,8 +3,8 @@
 const m = location.pathname.match(/\/ninonime\/u\/([0-9a-f]{12})\/?$/i);
 const FALLBACK = "https://ninokuu.id/ninonime/download";
 const $ = (id) => document.getElementById(id);
-const chapter = location.pathname.match(/^\/c\/([A-Za-z0-9_-]+)\/?$/);      // tautan chapter komik: dilayani c/index.html
-if (chapter) location.replace("/c/#" + chapter[1]);
+const shared = location.pathname.match(/^\/([ci])\/([A-Za-z0-9_-]+)\/?$/);      // chapter komik: c/index.html; halaman Info: i/index.html
+if (shared) location.replace("/" + shared[1] + "/#" + shared[2]);
 else if (!m) {
   $("tag").textContent = "404";
   $("h").textContent = "Halaman tidak ditemukan";
